@@ -199,7 +199,7 @@ function eventJsonLd(ev, st) {
     location: { '@type': 'Place', name: ev.venue, address: { '@type': 'PostalAddress', addressLocality: ev.kota } },
     performer: (ev.lineup || []).map((n) => ({ '@type': 'PerformingGroup', name: n })),
     offers,
-    image: ogVariant(ev.posterUrl),
+    ...(ev.posterUrl ? { image: ogVariant(ev.posterUrl) } : {}),
   };
   if (ev.endDate) o.endDate = ev.endDate;
   return o;
@@ -314,7 +314,7 @@ function jadwalDetailPage(req) {
 <div style="margin-top:20px"><span class="chip">${escapeHtml(ev.kategori)}</span></div>
 <h1>${escapeHtml(ev.title)}</h1>
 <div class="jadwal-meta"><span>${escapeHtml(fmtRange(ev))}</span><span>•</span><span>${escapeHtml(ev.venue)}, ${escapeHtml(ev.kota)}</span><span>•</span><span class="jadwal-chip${st === 'done' || st === 'cancelled' ? ' done' : ''}" style="margin-top:0">${escapeHtml(statusChip(st, ev, today))}</span></div>
-<figure class="jadwal-fig"><img src="${escapeHtml(imgVariant(ev.posterUrl, 1200))}" width="1200" height="675" alt="${escapeHtml(ev.title)}" /><figcaption>${escapeHtml(ev.posterCredit || '')}</figcaption></figure>
+${ev.posterUrl ? `<figure class="jadwal-fig"><img src="${escapeHtml(imgVariant(ev.posterUrl, 1200))}" width="1200" height="675" alt="${escapeHtml(ev.title)}" /><figcaption>${escapeHtml(ev.posterCredit || '')}</figcaption></figure>` : ''}
 <section><p>${escapeHtml(ev.description)}</p></section>
 <section><h2>Lineup</h2><ul class="jadwal-lineup">${(ev.lineup || []).map((n) => `<li>${escapeHtml(n)}</li>`).join('')}</ul></section>
 <section><h2>Tiket</h2><p>Harga: ${escapeHtml(hargaText(ev))}</p><p><a class="jadwal-tiket" href="/keluar/${escapeHtml(ev.slug)}" target="_blank" rel="nofollow sponsored">Tiket resmi</a><a href="${escapeHtml(ev.sumberUrl)}" target="_blank" rel="noreferrer">Sumber resmi ↗</a></p></section>
