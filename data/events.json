@@ -1,31 +1,12 @@
 {
   "events": [
     {
-      "description": "5 Seconds of Summer menambah satu pertunjukan encore di Jakarta pada 6 Desember 2026 di Indonesia Arena, setelah pertunjukan 14 November 2026 dilaporkan habis terjual. Promotor Chakra Live Asia menghadirkan Luke Hemmings, Michael Clifford, Calum Hood, dan Ashton Irwin dalam tur Everyone's A Star! World Tour, yang menampilkan materi terbaru mereka bersama lagu-lagu yang membesarkan nama band asal Australia ini sejak dekade lalu. Sejak debut sebagai band pop-rock asal Sydney, 5 Seconds of Summer membangun basis penggemar global lewat lagu-lagu yang memadukan energi rock dengan melodi pop yang mudah diingat. Tur Everyone's A Star! menandai babak baru mereka, dengan materi terbaru yang dibawakan bersama lagu-lagu lama yang sudah menjadi singalong wajib di setiap pertunjukan. Encore di Indonesia Arena ini memberi ruang bagi penggemar yang kehabisan tiket pada tanggal pertama untuk tetap menyaksikan pertunjukan yang sama. Tiket resmi dijual melalui situs 5sosjakarta.com dengan harga mulai Rp1.630.000 (kategori CAT 3 Rp1.320.000 dan CAT 4 Rp910.000 dilaporkan habis terjual) hingga Rp5.000.000, tergantung kategori tempat duduk dan festival. Calon penonton disarankan membeli hanya melalui situs resmi tersebut, karena pertunjukan pertama yang ludes terjual membuat pasar penjualan ulang rawan tiket palsu.",
-      "harga": 1630000,
-      "kategori": "Musik",
-      "kota": "Jakarta",
-      "lastCheckedAt": "2026-11-30",
-      "lineup": [
-        "5 Seconds of Summer"
-      ],
-      "posterCredit": "Foto 5 Seconds of Summer: Sharkywoo, via Wikimedia Commons (CC BY-SA 3.0).",
-      "posterUrl": "https://meramu.site/img/5sos-live.webp",
-      "slug": "5-seconds-of-summer-encore-jakarta",
-      "startDate": "2026-12-06",
-      "status": "upcoming",
-      "sumberUrl": "https://5sosjakarta.com",
-      "ticketUrl": "https://5sosjakarta.com",
-      "title": "5 Seconds of Summer: Encore Jakarta",
-      "venue": "Indonesia Arena"
-    },
-    {
-      "description": "IESF World Esports Championship 2026 (WEC26) adalah kejuaraan dunia esports antarnegara yang digelar 15–20 Desember 2026 di ICE BSD City, Tangerang. Indonesia kembali menjadi tuan rumah ajang Federasi Esports Internasional ini, yang mempertemukan perwakilan 101 negara dengan sekitar 700 atlet dan delegasi. Tujuh nomor dipertandingkan: Counter-Strike 2 putra dan putri, Dota 2, Mobile Legends: Bang Bang putra dan putri, PUBG Mobile, dan eFootball, dengan total hadiah 500.000 dolar Amerika Serikat. Kejuaraan dunia IESF mempertemukan tim nasional, bukan klub atau organisasi esports, sehingga setiap pertandingan membawa gengsi negara yang diwakili. Format ini membuat WEC berbeda dari turnamen esports komersial: atlet bertanding atas nama bendera mereka, dan medali yang diperebutkan menjadi bagian dari kebanggaan nasional. Bagi Indonesia, menjadi tuan rumah berarti panggung utama, dukungan penonton, dan sorotan dunia esports tertuju pada ICE BSD selama sepekan. Timnas Esports Indonesia tampil di hadapan publik sendiri, dengan dukungan penonton tuan rumah menjadi salah satu cerita utama turnamen ini. Informasi resmi mengenai jadwal pertandingan dan akses penonton tersedia di halaman resmi IESF di iesf.org/events/wec-2026. Harga tiket penonton belum diumumkan penyelenggara pada saat data ini terakhir diperiksa. Konferensi pers PB ESI 9 November menyebut rangkaian hingga 22 Desember (termasuk General Assembly IESF); pertandingan sendiri dijadwalkan 15–20 Desember menurut kalender resmi IESF.",
+      "description": "IESF World Esports Championship 2026 (WEC26) adalah kejuaraan dunia esports antarnegara yang digelar 15–20 Desember 2026 di ICE BSD City, Tangerang. Indonesia kembali menjadi tuan rumah ajang Federasi Esports Internasional ini, yang mempertemukan lebih dari 160 tim nasional dari 101 negara dengan 400+ atlet. Tujuh nomor dipertandingkan: Counter-Strike 2 putra dan putri, Dota 2, Mobile Legends: Bang Bang putra dan putri, PUBG Mobile, dan eFootball, dengan total hadiah 500.000 dolar Amerika Serikat. Kejuaraan dunia IESF mempertemukan tim nasional, bukan klub atau organisasi esports, sehingga setiap pertandingan membawa gengsi negara yang diwakili. Format ini membuat WEC berbeda dari turnamen esports komersial: atlet bertanding atas nama bendera mereka, dan medali yang diperebutkan menjadi bagian dari kebanggaan nasional. Bagi Indonesia, menjadi tuan rumah berarti panggung utama, dukungan penonton, dan sorotan dunia esports tertuju pada ICE BSD selama sepekan. Timnas Esports Indonesia tampil di hadapan publik sendiri, dengan dukungan penonton tuan rumah menjadi salah satu cerita utama turnamen ini. Informasi resmi mengenai jadwal pertandingan dan akses penonton tersedia di halaman resmi IESF di iesf.org/events/wec-2026. Harga tiket penonton belum diumumkan penyelenggara pada saat data ini terakhir diperiksa. Konferensi pers PB ESI 9 November menyebut rangkaian hingga 22 Desember (termasuk General Assembly IESF); pertandingan sendiri dijadwalkan 15–20 Desember menurut kalender resmi IESF.",
       "endDate": "2026-12-20",
       "harga": null,
       "kategori": "Esports",
       "kota": "Tangerang",
-      "lastCheckedAt": "2026-11-30",
+      "lastCheckedAt": "2026-12-07",
       "lineup": [
         "Timnas Esports Indonesia"
       ],
@@ -43,91 +24,11 @@
       "venue": "ICE BSD City"
     },
     {
-      "description": "Syahrini kembali ke panggung lewat konser tunggal \"Aku Kembali\" pada Selasa, 1 Desember 2026, di Tennis Indoor Senayan, Jakarta. Promotor Enjoy Live Experience bersama SYR Records menyiapkan sekitar 3.000 kursi untuk konser kembalinya penyanyi yang dikenal lewat lagu-lagu pop dan citra glamornya ini. Tiket dijual melalui guehadir.id dengan harga Rp500.000 hingga Rp35.000.000. Kategori VIP \"Kau Yang Utama\" (Rp35.000.000, 40 kursi) dilaporkan sudah habis terjual, begitu juga Membahana (Rp1.500.000), Seperti Itu (Rp750.000), dan Gubrak Gubrak (Rp500.000); kategori termurah yang masih tersedia adalah Cetar Rp2.500.000. Konser ini menjadi penampilan besar pertama Syahrini setelah sekian lama tidak menggelar konser tunggal, dan menjadi salah satu penutup tahun yang paling dibicarakan di kalangan penggemar musik pop Indonesia.",
-      "harga": 2500000,
-      "kategori": "Musik",
-      "kota": "Jakarta",
-      "lastCheckedAt": "2026-11-30",
-      "lineup": [
-        "Syahrini"
-      ],
-      "posterCredit": "Foto Syahrini: Sakkareppu, via Wikimedia Commons (CC BY 2.0).",
-      "posterUrl": "https://meramu.site/img/syahrini-live.webp",
-      "slug": "syahrini-aku-kembali-live-in-concert",
-      "startDate": "2026-12-01",
-      "status": "upcoming",
-      "sumberUrl": "https://guehadir.id",
-      "ticketUrl": "https://guehadir.id",
-      "title": "Syahrini: \"Aku Kembali\" Live in Concert",
-      "venue": "Tennis Indoor Senayan"
-    },
-    {
-      "description": "Desember Ceria 2026 merupakan konser musik tahunan yang diselenggarakan oleh Forum Musik FISIPOL (FMF) UGM sebagai bentuk perayaan sekaligus penutup perjalanan kepengurusan FMF setiap tahunnya. Bertempat di Taman Sansiro FISIPOL UGM, Desember Ceria menjadi ruang pertemuan bagi musisi, seniman, dan penikmat musik untuk berbagi karya, berekspresi, serta membangun kolaborasi dalam satu ekosistem seni dan musik independen di Yogyakarta. Mengusung tema \"Irama Warna\", Desember Ceria 2026 merayakan keberagaman irama, warna, dan cerita yang membentuk perjalanan serta kebersamaan dalam dunia musik dan seni. Melalui rangkaian acara yang berlangsung selama dua hari, Desember Ceria 2026 mengajak seluruh partisipan untuk menikmati berbagai bentuk ekspresi kreatif sekaligus menutup tahun dengan semangat kebersamaan dan kolaborasi. Penampil yang sudah diumumkan: Sastro Moeni, Mild Motion, dan Formasi (iringan) pada 5 Desember; DJ Early Hours pada 4–5 Desember; serta FMF (Forum Musik FISIPOL UGM) sebagai tuan rumah. Acara ini juga menghadirkan workshop yang terbuka untuk umum. Masuk gratis dan terbuka untuk umum, tanpa tiket. Meramu adalah media partner resmi acara ini.",
-      "endDate": "2026-12-05",
-      "harga": "gratis",
-      "kategori": "Musik",
-      "kota": "Yogyakarta",
-      "lastCheckedAt": "2026-12-01",
-      "lineup": [
-        "Sastro Moeni",
-        "Mild Motion",
-        "Formasi",
-        "DJ Early Hours",
-        "Forum Musik FISIPOL UGM"
-      ],
-      "slug": "desember-ceria-2026",
-      "startDate": "2026-12-04",
-      "ticketUrl": "https://www.instagram.com/desemberceria2026/",
-      "title": "Desember Ceria 2026",
-      "venue": "Taman Sansiro FISIPOL UGM"
-    },
-    {
-      "description": "BOYNEXTDOOR membawa tur dunia pertama mereka, KNOCK ON Vol.2, ke Jakarta pada Sabtu, 5 Desember 2026 pukul 19.00 WIB di ICE BSD Hall 5–6, Tangerang. Boy group asal Korea Selatan di bawah KOZ Entertainment ini tampil dalam rangkaian tur dunia yang menjadi penanda naiknya mereka ke panggung-panggung besar Asia. Promotor PK Entertainment menjual tiket lewat tiket.com dalam empat kategori: Pink Rp1.850.000, CAT 2 Rp2.350.000, CAT 1 Rp2.750.000, dan ONEDOOR VIP Rp3.400.000, belum termasuk pajak dan biaya administrasi. Informasi resmi tersedia di bndinjakarta.com.",
-      "harga": 1850000,
-      "kategori": "Musik",
-      "kota": "Tangerang",
-      "lastCheckedAt": "2026-11-30",
-      "lineup": [
-        "BOYNEXTDOOR"
-      ],
-      "posterCredit": "Foto BOYNEXTDOOR di KCON Japan 2024: tenasia, via Wikimedia Commons (CC BY 3.0).",
-      "posterUrl": "https://meramu.site/img/boynextdoor-live.webp",
-      "slug": "boynextdoor-knock-on-vol-2-jakarta",
-      "startDate": "2026-12-05",
-      "status": "upcoming",
-      "sumberUrl": "https://bndinjakarta.com",
-      "ticketUrl": "https://www.tiket.com",
-      "title": "BOYNEXTDOOR: KNOCK ON Vol.2 — Live in Jakarta",
-      "venue": "ICE BSD Hall 5-6"
-    },
-    {
-      "description": "SOUND OUUUT LOUD 2026 digelar Minggu, 6 Desember 2026 pukul 16.00–23.00 WIB di Stadion Gajayana, Malang. Festival musik ini menghadirkan Dewa 19 feat. Marcello Tahitoe (Ello) sebagai penampil utama, ditemani Pee Wee Gaskins dan Morfem, dengan penampil tambahan yang masih akan diumumkan. Tiket THIRD CALL dijual lewat Ruang Event: Tribun Pass Rp99.000, Festival Rp149.000, Premium Festival Rp279.000, dan Platinum Seating Rp999.000; tersedia juga bundling Dua Sedjoli Rp275.000 dan Rayakan Berempat Rp540.000. Acara ini khusus untuk penonton berusia 18 tahun ke atas, dan tiket wajib ditukar menjadi wristband di lokasi pada hari acara.",
-      "harga": 99000,
-      "kategori": "Musik",
-      "kota": "Malang",
-      "lastCheckedAt": "2026-11-30",
-      "lineup": [
-        "Dewa 19 feat. Marcello Tahitoe",
-        "Ghea Indrawari",
-        "Pee Wee Gaskins",
-        "Morfem"
-      ],
-      "posterCredit": "Foto Dewa 19: Irwandy Mazwir, via Wikimedia Commons (CC BY 2.0).",
-      "posterUrl": "https://meramu.site/img/dewa-19-live.webp",
-      "slug": "sound-ouuut-loud-2026",
-      "startDate": "2026-12-06",
-      "status": "upcoming",
-      "sumberUrl": "https://ruangevent.com/e/sound-out-loud",
-      "ticketUrl": "https://ruangevent.com/e/sound-out-loud",
-      "title": "SOUND OUUUT LOUD 2026",
-      "venue": "Stadion Gajayana Malang"
-    },
-    {
-      "description": "Boyz II Men dan Dewa 19 berbagi panggung di Indonesia Arena, Jakarta, pada 9 Desember 2026 pukul 18.00–22.00 WIB, masing-masing dengan set penuh berdurasi setara. Dewa 19 tampil bersama Ari Lasso dan Virzha. Promotor Rajawali Indonesia menjual tiket lewat Loket.com dengan harga mulai Rp300.000 hingga Rp7.500.000 untuk VIP BOX, belum termasuk pajak dan biaya platform. Penjualan dibuka 26 September 2026.",
+      "description": "Boyz II Men dan Dewa 19 berbagi panggung di Istora Senayan, Jakarta, pada 9 Desember 2026 pukul 18.00–22.00 WIB, masing-masing dengan set penuh berdurasi setara. Dewa 19 tampil bersama Ari Lasso dan Virzha. Promotor Rajawali Indonesia mengumumkan pada 2 Desember 2026 bahwa venue pindah dari Indonesia Arena ke Istora Senayan karena pertimbangan teknis dan keamanan; tiket yang sudah dibeli tetap berlaku. Rajawali Indonesia menjual tiket lewat Loket.com dengan harga mulai Rp300.000 hingga Rp7.500.000 untuk VIP BOX, belum termasuk pajak dan biaya platform. Penjualan dibuka 26 September 2026.",
       "harga": 300000,
       "kategori": "Musik",
       "kota": "Jakarta",
-      "lastCheckedAt": "2026-11-30",
+      "lastCheckedAt": "2026-12-07",
       "lineup": [
         "Boyz II Men",
         "Dewa 19",
@@ -142,7 +43,7 @@
       "sumberUrl": "https://rajawaliindonesia.co.id/concert",
       "ticketUrl": "https://www.loket.com/event/boyziimen-9des-3ux9",
       "title": "Boyz II Men + Dewa 19 Live in Jakarta",
-      "venue": "Indonesia Arena"
+      "venue": "Istora Senayan"
     },
     {
       "description": "Djakarta Warehouse Project 2026 digelar tiga hari, 11–13 Desember 2026, di JIExpo Kemayoran, Jakarta, untuk penonton 18 tahun ke atas. Promotor Ismaya Live menghadirkan fase pertama Afrojack, Alok, dan Axwell × Sebastian Ingrosso (back-to-back), dengan lineup fase kedua diumumkan awal November 2026, dipimpin set back-to-back spesial ARTBAT B2B R3HAB, ditemani Agents of Time, Ely Oaks, HALŌ, Ian Asher, serta Whisnu Santika, Adnan Veron x HBRP, Angger Dimas, W.W, Josiah, dan Gil Glaze. SYBER menjadi stage host dengan NENSHIN dan ALZENA sebagai nama pertama. Tiket 3-Day Pass dijual lewat dwpfest.com dan mitra resmi Loket serta Ticketmelon, mulai Rp1.700.000 untuk GA Early Entry 1, belum termasuk pajak dan biaya layanan. Tersedia juga 2-Day Pass dan Daily Pass.",
@@ -150,7 +51,7 @@
       "harga": 1700000,
       "kategori": "Musik",
       "kota": "Jakarta",
-      "lastCheckedAt": "2026-11-30",
+      "lastCheckedAt": "2026-12-07",
       "lineup": [
         "Afrojack",
         "Alok",
@@ -195,7 +96,7 @@
       "harga": 850000,
       "kategori": "Musik",
       "kota": "Bogor",
-      "lastCheckedAt": "2026-11-30",
+      "lastCheckedAt": "2026-12-07",
       "lineup": [
         "Dimash Qudaibergen"
       ],
@@ -215,7 +116,7 @@
       "harga": 1800000,
       "kategori": "Musik",
       "kota": "Jakarta",
-      "lastCheckedAt": "2026-11-30",
+      "lastCheckedAt": "2026-12-07",
       "lineup": [
         "BTS"
       ],
@@ -234,7 +135,7 @@
       "harga": "gratis",
       "kategori": "Lifestyle",
       "kota": "Depok",
-      "lastCheckedAt": "2026-11-30",
+      "lastCheckedAt": "2026-12-07",
       "lineup": [
         "Sayhivi",
         "NPD",
@@ -249,7 +150,7 @@
       "slug": "puncak-darmi-festival-2026",
       "startDate": "2026-12-20",
       "status": "upcoming",
-      "sumberUrl": "https://www.instagram.com/susu_mbokdarmi/",
+      "sumberUrl": "https://docs.google.com/document/d/1okZczuNeMBFfbxLL_gvzIxqgYpsbZz7iBjktKOD_Y7U/edit",
       "title": "Puncak Darmi Festival 2026",
       "venue": "Pesona Square"
     }
