@@ -1,12 +1,12 @@
 {
   "events": [
     {
-      "description": "IESF World Esports Championship 2026 (WEC26) adalah kejuaraan dunia esports antarnegara yang digelar 15–20 Desember 2026 di ICE BSD City, Tangerang. Indonesia kembali menjadi tuan rumah ajang Federasi Esports Internasional ini, yang mempertemukan lebih dari 160 tim nasional dari 101 negara dengan 400+ atlet. Tujuh nomor dipertandingkan: Counter-Strike 2 putra dan putri, Dota 2, Mobile Legends: Bang Bang putra dan putri, PUBG Mobile, dan eFootball, dengan total hadiah 500.000 dolar Amerika Serikat. Kejuaraan dunia IESF mempertemukan tim nasional, bukan klub atau organisasi esports, sehingga setiap pertandingan membawa gengsi negara yang diwakili. Format ini membuat WEC berbeda dari turnamen esports komersial: atlet bertanding atas nama bendera mereka, dan medali yang diperebutkan menjadi bagian dari kebanggaan nasional. Bagi Indonesia, menjadi tuan rumah berarti panggung utama, dukungan penonton, dan sorotan dunia esports tertuju pada ICE BSD selama sepekan. Timnas Esports Indonesia tampil di hadapan publik sendiri, dengan dukungan penonton tuan rumah menjadi salah satu cerita utama turnamen ini. Informasi resmi mengenai jadwal pertandingan dan akses penonton tersedia di halaman resmi IESF di iesf.org/events/wec-2026. Harga tiket penonton belum diumumkan penyelenggara pada saat data ini terakhir diperiksa. Konferensi pers PB ESI 9 November menyebut rangkaian hingga 22 Desember (termasuk General Assembly IESF); pertandingan sendiri dijadwalkan 15–20 Desember menurut kalender resmi IESF.",
+      "description": "IESF World Esports Championship 2026 (WEC26) adalah kejuaraan dunia esports antarnegara yang digelar 15–20 Desember 2026 di ICE BSD City, Tangerang. Indonesia kembali menjadi tuan rumah ajang Federasi Esports Internasional ini, yang mempertemukan lebih dari 160 tim nasional dari 101 negara dengan 400+ atlet. Tujuh nomor dipertandingkan: Counter-Strike 2 putra dan putri, Dota 2, Mobile Legends: Bang Bang putra dan putri, PUBG Mobile, dan eFootball, dengan total hadiah 500.000 dolar Amerika Serikat. Kejuaraan dunia IESF mempertemukan tim nasional, bukan klub atau organisasi esports, sehingga setiap pertandingan membawa gengsi negara yang diwakili. Format ini membuat WEC berbeda dari turnamen esports komersial: atlet bertanding atas nama bendera mereka, dan medali yang diperebutkan menjadi bagian dari kebanggaan nasional. Bagi Indonesia, menjadi tuan rumah berarti panggung utama, dukungan penonton, dan sorotan dunia esports tertuju pada ICE BSD selama sepekan. Timnas Esports Indonesia tampil di hadapan publik sendiri, dengan dukungan penonton tuan rumah menjadi salah satu cerita utama turnamen ini. Upacara pembukaan digelar Senin, 14 Desember 2026 pukul 20.00 WIB (pintu dibuka 19.00 WIB), dan upacara penutupan pada 20 Desember 2026 pukul 20.00 WIB. Informasi resmi mengenai jadwal pertandingan dan akses penonton tersedia di situs resmi wec.iesf.org; pada saat data ini terakhir diperiksa, halaman resmi masih mencantumkan tiket dan akses publik sebagai \"coming soon\", sehingga harga tiket belum dicantumkan di sini. Konferensi pers PB ESI 9 November menyebut rangkaian hingga 22 Desember (termasuk General Assembly IESF); pertandingan sendiri dijadwalkan 15–20 Desember menurut kalender resmi IESF.",
       "endDate": "2026-12-20",
       "harga": null,
       "kategori": "Esports",
       "kota": "Tangerang",
-      "lastCheckedAt": "2026-12-07",
+      "lastCheckedAt": "2026-12-14",
       "lineup": [
         "Timnas Esports Indonesia"
       ],
@@ -18,85 +18,17 @@
       "slug": "iesf-world-esports-championship-2026",
       "startDate": "2026-12-15",
       "status": "upcoming",
-      "sumberUrl": "https://iesf.org/events/wec-2026",
-      "ticketUrl": "https://iesf.org/events/wec-2026",
+      "sumberUrl": "https://wec.iesf.org/id",
+      "ticketUrl": "https://wec.iesf.org/id",
       "title": "IESF World Esports Championship 2026",
       "venue": "ICE BSD City"
-    },
-    {
-      "description": "Boyz II Men dan Dewa 19 berbagi panggung di Istora Senayan, Jakarta, pada 9 Desember 2026 pukul 18.00–22.00 WIB, masing-masing dengan set penuh berdurasi setara. Dewa 19 tampil bersama Ari Lasso dan Virzha. Promotor Rajawali Indonesia mengumumkan pada 2 Desember 2026 bahwa venue pindah dari Indonesia Arena ke Istora Senayan karena pertimbangan teknis dan keamanan; tiket yang sudah dibeli tetap berlaku. Rajawali Indonesia menjual tiket lewat Loket.com dengan harga mulai Rp300.000 hingga Rp7.500.000 untuk VIP BOX, belum termasuk pajak dan biaya platform. Penjualan dibuka 26 September 2026.",
-      "harga": 300000,
-      "kategori": "Musik",
-      "kota": "Jakarta",
-      "lastCheckedAt": "2026-12-07",
-      "lineup": [
-        "Boyz II Men",
-        "Dewa 19",
-        "Ari Lasso",
-        "Virzha"
-      ],
-      "posterCredit": "Foto Boyz II Men live: parttimemusic, via Wikimedia Commons (CC BY-SA 2.0).",
-      "posterUrl": "https://meramu.site/img/boyz-ii-men-live.webp",
-      "slug": "boyz-ii-men-dewa-19-jakarta",
-      "startDate": "2026-12-09",
-      "status": "upcoming",
-      "sumberUrl": "https://rajawaliindonesia.co.id/concert",
-      "ticketUrl": "https://www.loket.com/event/boyziimen-9des-3ux9",
-      "title": "Boyz II Men + Dewa 19 Live in Jakarta",
-      "venue": "Istora Senayan"
-    },
-    {
-      "description": "Djakarta Warehouse Project 2026 digelar tiga hari, 11–13 Desember 2026, di JIExpo Kemayoran, Jakarta, untuk penonton 18 tahun ke atas. Promotor Ismaya Live menghadirkan fase pertama Afrojack, Alok, dan Axwell × Sebastian Ingrosso (back-to-back), dengan lineup fase kedua diumumkan awal November 2026, dipimpin set back-to-back spesial ARTBAT B2B R3HAB, ditemani Agents of Time, Ely Oaks, HALŌ, Ian Asher, serta Whisnu Santika, Adnan Veron x HBRP, Angger Dimas, W.W, Josiah, dan Gil Glaze. SYBER menjadi stage host dengan NENSHIN dan ALZENA sebagai nama pertama. Tiket 3-Day Pass dijual lewat dwpfest.com dan mitra resmi Loket serta Ticketmelon, mulai Rp1.700.000 untuk GA Early Entry 1, belum termasuk pajak dan biaya layanan. Tersedia juga 2-Day Pass dan Daily Pass.",
-      "endDate": "2026-12-13",
-      "harga": 1700000,
-      "kategori": "Musik",
-      "kota": "Jakarta",
-      "lastCheckedAt": "2026-12-07",
-      "lineup": [
-        "Afrojack",
-        "Alok",
-        "Axwell",
-        "Sebastian Ingrosso",
-        "Billy Gillies",
-        "Cosmic Gate",
-        "Dimension",
-        "Dimitri Vegas",
-        "Eli & Fur",
-        "Lilly Palmer",
-        "Maddix",
-        "MaRLo",
-        "Tye Turner",
-        "ARTBAT",
-        "R3HAB",
-        "Agents of Time",
-        "Ely Oaks",
-        "HALŌ",
-        "Ian Asher",
-        "Whisnu Santika",
-        "Adnan Veron x HBRP",
-        "Angger Dimas",
-        "W.W",
-        "Josiah",
-        "Gil Glaze",
-        "NENSHIN",
-        "ALZENA"
-      ],
-      "posterCredit": "Foto The Weeknd di DWP 2018: RTotzke, via Wikimedia Commons (CC BY-SA 4.0).",
-      "posterUrl": "https://meramu.site/img/dwp-live.webp",
-      "slug": "djakarta-warehouse-project-2026",
-      "startDate": "2026-12-11",
-      "status": "upcoming",
-      "sumberUrl": "https://dwpfest.com",
-      "ticketUrl": "https://dwpfest.com",
-      "title": "Djakarta Warehouse Project 2026",
-      "venue": "JIExpo Kemayoran"
     },
     {
       "description": "Dimash Qudaibergen membawa DiMENSIONS World Tour ke Indonesia pada Sabtu, 29 Mei 2027, di SICC Sentul, Bogor. Konser ini semula dijadwalkan 12 Desember 2026 dan dijadwalkan ulang ke 29 Mei 2027 menurut halaman resmi Loket. Penyanyi asal Kazakhstan yang dikenal lewat jangkauan vokal luar biasa ini tampil dalam rangkaian tur dunia yang singgah di berbagai kota besar. Tiket dijual lewat Loket.com dengan harga mulai CAT 4 Rp850.000 hingga VVIP Rp8.700.000; general sale dibuka 26 Oktober 2026. Informasi resmi tersedia di DQDiMENSIONSWorldTourINA.com; konferensi pers digelar 14 Oktober 2026.",
       "harga": 850000,
       "kategori": "Musik",
       "kota": "Bogor",
-      "lastCheckedAt": "2026-12-07",
+      "lastCheckedAt": "2026-12-14",
       "lineup": [
         "Dimash Qudaibergen"
       ],
@@ -106,7 +38,7 @@
       "startDate": "2027-05-29",
       "status": "upcoming",
       "sumberUrl": "https://dqdimensionsworldtourina.com",
-      "ticketUrl": "https://www.loket.com",
+      "ticketUrl": "https://www.loket.com/event/dimash-qudaibergen-dimensions-first-concert-in-indonesia_wx91",
       "title": "Dimash Qudaibergen: LIVE IN INDONESIA",
       "venue": "SICC Sentul"
     },
@@ -116,7 +48,7 @@
       "harga": 1800000,
       "kategori": "Musik",
       "kota": "Jakarta",
-      "lastCheckedAt": "2026-12-07",
+      "lastCheckedAt": "2026-12-14",
       "lineup": [
         "BTS"
       ],
@@ -135,7 +67,7 @@
       "harga": "gratis",
       "kategori": "Lifestyle",
       "kota": "Depok",
-      "lastCheckedAt": "2026-12-07",
+      "lastCheckedAt": "2026-12-14",
       "lineup": [
         "Sayhivi",
         "NPD",
