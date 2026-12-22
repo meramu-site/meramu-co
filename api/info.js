@@ -199,7 +199,7 @@ function eventJsonLd(ev, st) {
     location: { '@type': 'Place', name: ev.venue, address: { '@type': 'PostalAddress', addressLocality: ev.kota } },
     performer: (ev.lineup || []).map((n) => ({ '@type': 'PerformingGroup', name: n })),
     offers,
-    ...(ev.posterUrl ? { image: ogVariant(ev.posterUrl) } : {}),
+    image: ogVariant(ev.posterUrl),
   };
   if (ev.endDate) o.endDate = ev.endDate;
   return o;
@@ -278,10 +278,19 @@ function jadwalHubPage(req) {
     }).join('');
   }
   if (!listHtml) listHtml = `<p>Belum ada event untuk filter ini. <a href="/jadwal">Lihat semua event</a>.</p>`;
+  const nearest = [...events]
+    .filter((e) => ['upcoming', 'ongoing'].includes(deriveStatus(e, today)))
+    .sort((a, b) => (a.startDate < b.startDate ? -1 : a.startDate > b.startDate ? 1 : 0))[0];
+  const headline = nearest
+    ? `Jadwal Event: ${nearest.title} ${fmtRange(nearest)}`
+    : 'Jadwal Event';
+  const subline = nearest
+    ? `Terdekat: ${nearest.venue}, ${nearest.kota} • ${statusChip(deriveStatus(nearest, today), nearest, today)}`
+    : 'Konser, festival, dan esports di Indonesia';
   const body = `<a class="back" style="margin:0 0 20px" href="/">&larr; Beranda</a>
 <div style="margin-top:20px"><span class="chip">Jadwal</span></div>
-<h1>Jadwal Event</h1>
-<div class="jadwal-meta"><b>Meramu</b><span>•</span><span>Konser, festival, dan esports di Indonesia</span></div>
+<h1>${escapeHtml(headline)}</h1>
+<div class="jadwal-meta"><b>Meramu</b><span>•</span><span>${escapeHtml(subline)}</span></div>
 <section><p>Konser, festival, dan pertandingan yang sudah terverifikasi dari sumber resmi promotor atau venue. Event yang sudah lewat tidak dihapus: statusnya berubah menjadi "Sudah berlangsung" dan tetap bisa dibuka.</p></section>
 ${filters}
 ${listHtml}
@@ -314,7 +323,7 @@ function jadwalDetailPage(req) {
 <div style="margin-top:20px"><span class="chip">${escapeHtml(ev.kategori)}</span></div>
 <h1>${escapeHtml(ev.title)}</h1>
 <div class="jadwal-meta"><span>${escapeHtml(fmtRange(ev))}</span><span>•</span><span>${escapeHtml(ev.venue)}, ${escapeHtml(ev.kota)}</span><span>•</span><span class="jadwal-chip${st === 'done' || st === 'cancelled' ? ' done' : ''}" style="margin-top:0">${escapeHtml(statusChip(st, ev, today))}</span></div>
-${ev.posterUrl ? `<figure class="jadwal-fig"><img src="${escapeHtml(imgVariant(ev.posterUrl, 1200))}" width="1200" height="675" alt="${escapeHtml(ev.title)}" /><figcaption>${escapeHtml(ev.posterCredit || '')}</figcaption></figure>` : ''}
+<figure class="jadwal-fig"><img src="${escapeHtml(imgVariant(ev.posterUrl, 1200))}" width="1200" height="675" alt="${escapeHtml(ev.title)}" /><figcaption>${escapeHtml(ev.posterCredit || '')}</figcaption></figure>
 <section><p>${escapeHtml(ev.description)}</p></section>
 <section><h2>Lineup</h2><ul class="jadwal-lineup">${(ev.lineup || []).map((n) => `<li>${escapeHtml(n)}</li>`).join('')}</ul></section>
 <section><h2>Tiket</h2><p>Harga: ${escapeHtml(hargaText(ev))}</p><p><a class="jadwal-tiket" href="/keluar/${escapeHtml(ev.slug)}" target="_blank" rel="nofollow sponsored">Tiket resmi</a><a href="${escapeHtml(ev.sumberUrl)}" target="_blank" rel="noreferrer">Sumber resmi ↗</a></p></section>
